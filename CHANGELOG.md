@@ -1,3 +1,10 @@
+# [5.0.0-next.6](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v5.0.0-next.5...v5.0.0-next.6) (2026-11-27)
+
+
+### Bug Fixes
+
+* **android:** bump ioninappbrowser-android to 2.1.1 ([#137](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/137)) ([fbff1fd](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/fbff1fd70d04ecf670ed066d57c2d2604d54b995))
+
 ## [4.1.1](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v4.1.0...v4.1.1) (2026-11-27)
 
 
@@ -5,7 +12,33 @@
 
 * **android:** bump ioninappbrowser-android to 2.1.1 ([#137](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/137)) ([fbff1fd](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/fbff1fd70d04ecf670ed066d57c2d2604d54b995))
 
-# [4.1.0](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v4.0.4...v4.1.0) (2026-10-15)
+# [5.0.0-next.5](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v5.0.0-next.4...v5.0.0-next.5) (2026-11-20)
+
+
+### Bug Fixes
+
+* **android:** avoid implicit parent project property lookup deprecated in Gradle 9 ([#136](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/136)) ([4478a25](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/4478a25e5d6938e816eab24d41e3825edd06b960))
+
+# [5.0.0-next.4](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v5.0.0-next.3...v5.0.0-next.4) (2026-11-11)
+
+
+### Bug Fixes
+
+* **android:** remove location permissions from plugin  ([#133](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/133)) ([c0835b6](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/c0835b6250ee03162fb0acd0b85370eb9e3321e7))
+
+
+### BREAKING CHANGES
+
+* **android:** **(Android only)** Plugin version 5 no longer declares `ACCESS_COARSE_LOCATION` nor  `ACCESS_FINE_LOCATION`. If you require location access in webpages opened in the InAppBrowser's WebView, you may need to add those permissions to your app's `AndroidManifest.xml`.
+
+# [5.0.0-next.3](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v5.0.0-next.2...v5.0.0-next.3) (2026-10-23)
+
+
+### Bug Fixes
+
+* remove "prepare" for NPM 12 ([#129](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/129)) ([da4d9ff](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/da4d9ff5f681511febff21c49c4ffa5f0a46a4d0))
+
+# [5.0.0-next.2](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v5.0.0-next.1...v5.0.0-next.2) (2026-10-15)
 
 
 ### Bug Fixes
@@ -16,6 +49,28 @@
 ### Features
 
 * **android:** Provide successUrlPatterns to auto-close webview  ([#128](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/128)) ([e559fe2](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/e559fe2abc4c5962277b06017b362857c43d8cda))
+
+# [4.1.0](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v4.0.4...v4.1.0) (2026-10-15)
+
+
+### Bug Fixes
+
+* **android:** bugfixes from native library update ([#127](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/127)) ([212a54d](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/212a54dfce0f36f50ca07dd23796f1b2b5e1f4ab))
+
+### Features
+
+* **android:** Provide successUrlPatterns to auto-close webview  ([#128](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/128)) ([e559fe2](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/e559fe2abc4c5962277b06017b362857c43d8cda))
+
+# [5.0.0-next.1](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v4.0.4...v5.0.0-next.1) (2026-10-08)
+
+### Features
+
+* Bump major version to 5 ([8beb4a1](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/8beb4a1e416df533a0f1f81d4223e03af7f6d016))
+
+
+### BREAKING CHANGES
+
+* This version includes support for Capacitor 9, which requires a major version bump.
 
 ## [4.0.4](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v4.0.3...v4.0.4) (2026-10-07)
 
