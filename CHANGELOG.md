@@ -1,3 +1,20 @@
+# [5.0.0](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v4.1.1...v5.0.0) (2026-11-30)
+
+
+* feat!: add Capacitor 9 support ([#139](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/139)) ([6103ee5](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/6103ee54584d215aa08c877631d7dab10fa89d26))
+
+
+### BREAKING CHANGES
+
+* Plugin now requires Capacitor 9.
+
+Co-authored-by: jcesarmobile <jcesarmobile@gmail.com>
+Co-authored-by: Pedro Bilro <pedro.gustavo.bilro@outsystems.com>
+Co-authored-by: Chace Daniels <chace.daniels@outsystems.com>
+Co-authored-by: [secure] <[secure]@martynus.net>
+Co-authored-by: Mark Anderson <emer@emer.net>
+Co-authored-by: André Destro <254790+andredestro@users.noreply.github.com>
+
 # [5.0.0-next.6](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v5.0.0-next.5...v5.0.0-next.6) (2026-11-27)
 
 
