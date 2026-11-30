@@ -10,7 +10,7 @@ let package = Package(
             targets: ["InAppBrowserPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor", exact: "9.0.0-alpha.7"),
+        .package(url: "https://github.com/ionic-team/capacitor.git", exact: "9.0.0"),
         .package(url: "https://github.com/OutSystems/OSInAppBrowserLib-iOS.git", exact: "3.0.0")
     ],
     targets: [
