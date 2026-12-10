@@ -3,6 +3,7 @@ module.exports = {
     { name: "main", channel: "latest" },
     { name: "next", channel: "next", prerelease: true },
     { name: "development", channel: "dev", prerelease: true },
+    { name: "4.x", channel: "latest-8" },
   ],
   repositoryUrl: "https://github.com/ionic-team/capacitor-os-inappbrowser.git",
   plugins: [
