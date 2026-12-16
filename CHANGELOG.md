@@ -1,3 +1,10 @@
+## [5.0.1](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v5.0.0...v5.0.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **android:** bump ioninappbrowser-android to 3.0.1 to fix FileProvider authority collision ([#141](https://github.com/ionic-team/capacitor-os-inappbrowser/issues/141)) ([a2a9573](https://github.com/ionic-team/capacitor-os-inappbrowser/commit/a2a9573c434d05e3110e3b1c015d3990ce47a4e6))
+
 # [5.0.0](https://github.com/ionic-team/capacitor-os-inappbrowser/compare/v4.1.1...v5.0.0) (2026-11-30)
 
 
